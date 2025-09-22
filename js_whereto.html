@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+    <script>
+     function myFunction(){
+     document.getElementById("demo1").innerHTML = "Paragraph changed.";
+     }
+     </script>
+     </head>
+<body>
+    
+    <!-- EXAMPLE 1 -->
+    <h2>JavaScript in Body</h2>
+    <p id="demo"></p>
+    <script>document.getElementById('demo').innerHTML = "My First JavaScript";</script>
+
+    <!-- EXAMPLE 2 -->
+    <h2>Demo JavaScript in Head</h2>
+    <p id="demo1">A Paragraph</p>
+    <button type="button" onclick="myFunction()">Try it</button>
+
+    <!-- EXAMPLE 3 -->
+     <h2>Demo JavaScript in Body</h2>
+     <p id="demo2">A Paragraph</p>
+     <button type="button" onclick="myFunctions()">Try it</button>
+     <script>
+        function myFunctions() {
+        document.getElementById("demo2").innerHTML = "Paragraph changed.";
+        }
+    </script>
+    
+    <!-- EXAMPLE 4 -->
+    <h2>Demo External JavaScript</h2>
+    <p id="demo3">A Paragraph.</p>
+    <button type="button" onclick="myFunctionss()">Try it</button>
+    <p>This example links to "myScript.js".</p>
+    <p>(myFunction is stored in "myScript.js")</p>
+    <script src="myScript.js"></script>
+
+    <!-- EXAMPLE 5 -->
+     <h2>External JavaScript</h2>
+    <p id="demo4">A Paragraph.</p>
+    <button type="button" onclick="myFunctionsss()">Click Me</button>
+    <p>This example uses a full web URL to link to "myScript.js".</p>
+    <p>(myFunction is stored in "myScript.js")</p>
+    <script src="https://www.w3schools.com/js/myScript.js"></script>
+     
+    <!-- EXAMPLE 6 -->
+    <h2>External JavaScript</h2>
+    <p id="demo5">A Paragraph.</p>
+    <button type="button" onclick="myFunctionssss()">Try it</button>
+    <p>This example uses a file path to link to "myScript.js".</p>
+    <p>(myFunction is stored in "myScript.js")</p>
+    <script src="/JAVASKRRT/myScript.js"></script>
+
+    <!-- EXAMPLE 7 -->w
+    <h2>Demo External JavaScript</h2>
+    <p id="demo6">A Paragraph.</p>
+    <button type="button" onclick="myFunctioner()">Try it</button>
+    <p>This example links to "myScript.js".</p>
+    <p>(myFunction is stored in "myScript.js")</p>
+    <script src="myScript.js"></script> 
+
+
+
+</body>
+</html>
